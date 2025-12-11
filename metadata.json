@@ -1,0 +1,5 @@
+{
+  "name": "Copy of SecureAuth React System",
+  "description": "A complete authentication demonstration with Login, Register, Protected Routes, and Role-based access control (Admin/User). simulating a Node.js/MongoDB backend.",
+  "requestFramePermissions": []
+}
