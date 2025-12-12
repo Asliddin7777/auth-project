@@ -1,6 +1,6 @@
 import React from 'react';
 import { useAuth } from '../context/AuthContext';
-import { LogOut, User as UserIcon, Shield, Menu, X, LayoutDashboard } from 'lucide-react';
+import { LogOut, User as UserIcon, Shield, Menu, X, LayoutDashboard, Globe } from 'lucide-react';
 import { UserRole } from '../types';
 
 interface LayoutProps {
@@ -66,6 +66,16 @@ export const Layout: React.FC<LayoutProps> = ({ children, activePage, onNavigate
                 <NavItem name="User Management" page="admin" icon={UserIcon} />
               )}
             </nav>
+
+            <div className="p-4 bg-indigo-50 m-4 rounded-lg border border-indigo-100">
+              <div className="flex items-center gap-2 text-xs font-medium text-indigo-800 mb-1">
+                <Globe className="h-3 w-3" />
+                Browser Mode
+              </div>
+              <p className="text-[10px] text-indigo-600 leading-tight">
+                Backend is simulated in browser. Download code to run real Node server.
+              </p>
+            </div>
 
             <div className="p-4 border-t border-gray-200">
               <div className="flex items-center mb-4">
